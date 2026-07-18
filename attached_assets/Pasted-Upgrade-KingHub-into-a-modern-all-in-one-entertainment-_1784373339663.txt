@@ -1,0 +1,129 @@
+Upgrade KingHub into a modern all-in-one entertainment, learning, and community platform with a premium futuristic UI (dark mode by default, blue and cyan glow accents, glassmorphism, smooth animations, and fully responsive).
+
+Add these modules:
+
+🏠 Home
+- Hero section with animated banner
+- Trending Now carousel
+- Search bar
+- Featured content
+- Personalized recommendations
+
+🎬 Movies
+- Trending Movies (updated regularly)
+- Tamil, English, Hindi, Korean, Japanese categories
+- Upcoming movies
+- Movie details (poster, cast, trailer, rating, reviews)
+- Watchlist
+- Search and filters
+
+🎌 Anime
+- Trending Anime
+- Latest Episodes
+- Popular Series
+- Anime Movies
+- Genres
+- Ratings and Reviews
+- Watchlist
+
+🎮 Games
+- PC, Mobile, PlayStation, Xbox
+- Trending Games
+- New Releases
+- Game Reviews
+- Game News
+- Search and Categories
+
+📚 Learning Hub
+- Engineering Hub
+- School Hub
+- College Hub
+- Java
+- C++
+- Python
+- Data Structures & Algorithms
+- Web Development
+- AI & Machine Learning
+- Aptitude
+- Interview Preparation
+- Semester-wise Notes
+- Previous Year Question Papers
+- PDF Notes
+- Video Tutorials
+- Coding Challenges
+- Quiz Section
+
+🤖 AI Study Assistant
+- AI chatbot to answer school, college, engineering, coding, maths, physics, chemistry, DSA, Java, C++, placement, and career questions.
+- Summarize notes
+- Explain concepts simply
+- Generate quizzes
+- Suggest study plans
+
+👥 Community
+- User Profiles
+- Create Posts
+- Upload Images
+- Upload Videos
+- Like, Comment, Share
+- Follow Users
+- Notifications
+- Chat
+
+🔍 Global Search
+Search everything:
+- Movies
+- Anime
+- Games
+- Courses
+- Notes
+- Users
+- Posts
+
+📰 News Hub
+- Trending Movie News
+- Anime News
+- Gaming News
+- Technology News
+- Education News
+
+⭐ User Dashboard
+- Recently Viewed
+- Saved Courses
+- Watchlist
+- Favorite Games
+- Learning Progress
+- Badges & Achievements
+
+⚙ Settings
+- Dark/Light Mode
+- Profile Management
+- Change Password
+- Notifications
+- Privacy Settings
+
+Admin Dashboard
+- Manage Users
+- Manage Movies
+- Manage Anime
+- Manage Games
+- Manage Courses
+- Manage Posts
+- Manage News
+- View Analytics
+
+Technical Requirements
+- Responsive Design
+- Smooth Animations
+- Glassmorphism UI
+- Lazy Loading
+- Search & Filter
+- File Upload
+- Email Notifications
+- Plain Java Backend
+- MySQL Database
+- Secure Login & Registration
+- Modular Code Structure
+- Clean and professional UI similar to Netflix + Discord + GitHub + Coursera combined.
+
+The website should feel premium, fast, modern, and intuitive, with a futuristic entertainment and education experience.

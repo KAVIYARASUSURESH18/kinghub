@@ -25,6 +25,10 @@ import Notifications from '@/pages/notifications';
 import Settings from '@/pages/settings';
 import Watchlist from '@/pages/watchlist';
 import Admin from '@/pages/admin';
+import Anime from '@/pages/anime';
+import AnimeDetail from '@/pages/anime-detail';
+import AnimeWatchlist from '@/pages/anime-watchlist';
+import News from '@/pages/news';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -49,27 +53,33 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/login" component={Login} />
       <Route path="/register" component={Register} />
-      
+
       <Route path="/dashboard"><Protected component={Dashboard} /></Route>
       <Route path="/feed"><Protected component={Feed} /></Route>
-      
+
       <Route path="/movies"><Protected component={Movies} /></Route>
       <Route path="/movies/watchlist"><Protected component={Watchlist} /></Route>
       <Route path="/movies/:id"><Protected component={MovieDetail} /></Route>
-      
+
+      <Route path="/anime/watchlist"><Protected component={AnimeWatchlist} /></Route>
+      <Route path="/anime"><Protected component={Anime} /></Route>
+      <Route path="/anime/:id"><Protected component={AnimeDetail} /></Route>
+
       <Route path="/games"><Protected component={Games} /></Route>
       <Route path="/games/:id"><Protected component={GameDetail} /></Route>
-      
+
       <Route path="/courses"><Protected component={Courses} /></Route>
       <Route path="/courses/:id"><Protected component={CourseDetail} /></Route>
-      
+
+      <Route path="/news"><Protected component={News} /></Route>
+
       <Route path="/profile/:username"><Protected component={Profile} /></Route>
       <Route path="/search"><Protected component={Search} /></Route>
       <Route path="/chatbot"><Protected component={Chatbot} /></Route>
       <Route path="/notifications"><Protected component={Notifications} /></Route>
       <Route path="/settings"><Protected component={Settings} /></Route>
       <Route path="/admin"><Protected component={Admin} /></Route>
-      
+
       <Route component={NotFound} />
     </Switch>
   );

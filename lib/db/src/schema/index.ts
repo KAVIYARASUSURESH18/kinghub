@@ -5,3 +5,5 @@ export * from "./games";
 export * from "./courses";
 export * from "./notifications";
 export * from "./chat";
+export * from "./anime";
+export * from "./news";
