@@ -1,0 +1,228 @@
+📱 Module 1: Social Media
+Home Feed
+📝 Create Post
+📷 Upload Image
+🎥 Upload Video
+😊 Emoji Support
+❤️ Like
+💬 Comment
+🔁 Share
+🔖 Save Post
+🗑 Delete Own Post
+✏ Edit Own Post
+User Profile
+Profile Picture
+Cover Photo
+Bio
+Followers
+Following
+Posts Count
+Follow System
+Follow
+Unfollow
+Followers List
+Following List
+Notifications
+Someone liked your post
+Someone commented
+Someone followed you
+🎬 Module 2: Movies
+Categories
+Action
+Comedy
+Thriller
+Horror
+Sci-Fi
+Anime
+Tamil
+Telugu
+Malayalam
+Hindi
+English
+Movie Details
+Poster
+Title
+Genre
+Rating
+Duration
+Release Year
+Cast
+Trailer (YouTube)
+Description
+User Features
+Add to Watchlist
+Rate Movie
+Review Movie
+Favorite Movies
+🎮 Module 3: Games
+Categories
+PC
+Mobile
+PlayStation
+Xbox
+Nintendo
+Features
+Game Banner
+Screenshots
+Description
+Ratings
+Game News
+Download Links (if applicable)
+Wishlist
+📚 Module 4: Online Courses
+Categories
+Java
+C++
+Python
+Web Development
+AI
+Cyber Security
+Data Structures
+Course Page
+Course Image
+Instructor
+Duration
+Lessons
+PDFs
+Videos
+Progress Bar
+🔍 Module 5: Global Search
+
+Search:
+
+Movies
+Users
+Games
+Courses
+Posts
+
+Filters:
+
+Category
+Rating
+Language
+Date
+Popularity
+📂 Module 6: File Upload
+
+Users can upload:
+
+Profile Photos
+Post Images
+Videos
+Course PDFs
+Documents
+
+Validation:
+
+Maximum file size
+Allowed file types
+Virus scanning (future enhancement)
+💬 Comments
+
+Features:
+
+Add Comment
+Reply
+Edit
+Delete
+Emoji Support
+❤️ Likes
+
+Like
+Unlike
+
+Display:
+
+❤️ 2.5K Likes
+📊 Database Tables
+users
+posts
+comments
+likes
+followers
+movies
+movie_reviews
+games
+courses
+lessons
+watchlist
+notifications
+uploads
+search_history
+📁 Updated Project Structure
+InfinityHub
+
+login/
+register/
+profile/
+
+social/
+    feed.jsp
+    createpost.jsp
+    comments.jsp
+
+movies/
+    movie.jsp
+    watchlist.jsp
+
+games/
+    games.jsp
+
+courses/
+    courses.jsp
+
+uploads/
+
+search/
+
+admin/
+
+css/
+
+js/
+
+java/
+
+database/
+🎨 UI Layout
+------------------------------------------------
+LOGO      SEARCH           🔔  👤  🌙
+------------------------------------------------
+
+🏠 Home
+🎬 Movies
+🎮 Games
+📚 Courses
+👥 Community
+
+-----------------------------------------------
+
+Create Post
+
+-----------------------------------------------
+
+Feed
+
+-----------------------------------------------
+
+Trending Movies
+
+-----------------------------------------------
+
+Trending Games
+
+-----------------------------------------------
+
+Popular Courses
+📱 Responsive Design
+Mobile
+Tablet
+Laptop
+Desktop
+🔒 Security
+SQL Injection protection
+Password hashing
+Input validation
+Session management
+File upload validation

@@ -1,0 +1,4 @@
+- [KingHub auth & JWT setup](kinghub-auth.md) — local JWT, bcryptjs, token in localStorage `kinghub_token`; admin = id=1 or username `admin`
+- [KingHub OpenAPI codegen quirks](kinghub-codegen-quirks.md) — no `format: email` in spec; Orval+Zod v3 `zod.email()` doesn't exist in v3
+- [KingHub custom-fetch subpath export](kinghub-custom-fetch.md) — must add `"./custom-fetch": "./src/custom-fetch.ts"` to api-client-react package.json exports
+- [KingHub DB seed approach](kinghub-db-seed.md) — `cast` is reserved SQL keyword, must quote as `"cast"`; bcrypt via node_modules/.pnpm/bcryptjs@3.0.3 path

@@ -1,45 +1,47 @@
-# [Project name]
+# KingHub
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+KingHub is a full-stack social entertainment platform where users can discover movies, track games, master courses, and connect with people who share their interests — all in one premium digital lounge.
 
 ## Run & Operate
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
-- `pnpm run typecheck` — full typecheck across all packages
-- `pnpm run build` — typecheck + build all packages
-- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- **Frontend** (`artifacts/kinghub`): React + Vite app served at `/`
+- **API Server** (`artifacts/api-server`): Express 5 + TypeScript REST API served at `/api`
+- Both workflows are managed by Replit and start automatically.
 
-## Stack
+## Architecture
 
-- pnpm workspaces, Node.js 24, TypeScript 5.9
-- API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
+- **Monorepo**: pnpm workspaces
+- **Frontend**: React 18, Vite, TanStack Query, Wouter, Tailwind CSS v4, shadcn/ui, Framer Motion
+- **Backend**: Express 5, TypeScript, Drizzle ORM
+- **Database**: PostgreSQL (Replit-managed)
+- **Auth**: JWT tokens stored in `localStorage` under key `kinghub_token`
+- **AI Chatbot**: Keyword-based response engine (no external API key required)
 
-## Where things live
+## Key Packages
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+| Package | Purpose |
+|---|---|
+| `@workspace/api-client-react` | Orval-generated TanStack Query hooks |
+| `@workspace/api-zod` | Orval-generated Zod validation schemas |
+| `@workspace/db` | Drizzle schema + DB client |
+| `@workspace/api-spec` | OpenAPI spec source of truth |
 
-## Architecture decisions
+## Accounts (Dev Seed)
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+| Role | Username | Email | Password |
+|---|---|---|---|
+| Admin | admin | admin@kinghub.com | admin123 |
+| User | alexrivera | alex@kinghub.com | password123 |
+| User | priyasharma | priya@kinghub.com | password123 |
+| User | kaviyarasu | kavi@kinghub.com | password123 |
 
-## Product
+## Admin Access
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+Navigate to `/admin` after logging in as `admin`. The first registered user (id=1) or username `admin` gets admin privileges.
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
-
-## Gotchas
-
-_Populate as you build — sharp edges, "always run X before Y" rules._
-
-## Pointers
-
-- See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
+- Brand colors: primary `#6C63FF` (violet), accent `#00D4FF` (cyan), dark bg `#121212`
+- Design aesthetic: Futuristic Dark-Mode Lounge with glassmorphism cards and neon glow accents
+- Auth strategy: Local JWT (bcryptjs + jsonwebtoken) — user-described email/password flow
+- No `format: email` in OpenAPI spec (breaks Orval + Zod v3 codegen)

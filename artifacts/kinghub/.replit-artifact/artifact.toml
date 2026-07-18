@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "KingHub"
+version = "1.0.0"
+id = "artifacts/kinghub"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24834
+
+[services.development]
+run = "pnpm --filter @workspace/kinghub run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/kinghub", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/kinghub/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24834"
+BASE_PATH = "/"
