@@ -448,7 +448,7 @@ function TopNav() {
   );
 }
 
-export function AppLayout({ children }: { children: React.ReactNode }) {
+export default function AppLayout({ children }: { children: React.ReactNode }) {
   return (
     <SidebarProvider>
       <div className="flex min-h-[100dvh] w-full bg-background selection:bg-primary/30 text-foreground overflow-hidden">
